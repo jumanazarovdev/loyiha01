@@ -3,21 +3,19 @@ import './App.css';
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div className="container">
+     <header>
+      <h1>Company name</h1>
+      <nav>
+        <ul>
+          <li><a href="#">Features</a> </li>
+          <li><a href="#">Enterprise</a> </li>
+          <li><a href="#">Support</a> </li>
+          <li><a href="#">Pricing</a></li>
+          <li><button>Sing up</button></li>
+        </ul>
+      </nav>
+     </header>
     </div>
   );
 }
