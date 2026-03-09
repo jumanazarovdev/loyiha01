@@ -12,7 +12,7 @@ function App() {
           <li><a href="#">Enterprise</a> </li>
           <li><a href="#">Support</a> </li>
           <li><a href="#">Pricing</a></li>
-          <li><button>Sing up</button></li>
+          <li><a className="btn btn-outline-primary">Sing up</a></li>
         </ul>
       </nav>
      </header>
